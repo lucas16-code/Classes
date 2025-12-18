@@ -1,0 +1,14 @@
+C:\Users\Lucas\Documents\c#_Classe\argNomeados\bin\Debug\net9.0\argNomeados.exe
+C:\Users\Lucas\Documents\c#_Classe\argNomeados\bin\Debug\net9.0\argNomeados.deps.json
+C:\Users\Lucas\Documents\c#_Classe\argNomeados\bin\Debug\net9.0\argNomeados.runtimeconfig.json
+C:\Users\Lucas\Documents\c#_Classe\argNomeados\bin\Debug\net9.0\argNomeados.dll
+C:\Users\Lucas\Documents\c#_Classe\argNomeados\bin\Debug\net9.0\argNomeados.pdb
+C:\Users\Lucas\Documents\c#_Classe\argNomeados\obj\Debug\net9.0\argNomeados.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lucas\Documents\c#_Classe\argNomeados\obj\Debug\net9.0\argNomeados.AssemblyInfoInputs.cache
+C:\Users\Lucas\Documents\c#_Classe\argNomeados\obj\Debug\net9.0\argNomeados.AssemblyInfo.cs
+C:\Users\Lucas\Documents\c#_Classe\argNomeados\obj\Debug\net9.0\argNomeados.csproj.CoreCompileInputs.cache
+C:\Users\Lucas\Documents\c#_Classe\argNomeados\obj\Debug\net9.0\argNomeados.dll
+C:\Users\Lucas\Documents\c#_Classe\argNomeados\obj\Debug\net9.0\refint\argNomeados.dll
+C:\Users\Lucas\Documents\c#_Classe\argNomeados\obj\Debug\net9.0\argNomeados.pdb
+C:\Users\Lucas\Documents\c#_Classe\argNomeados\obj\Debug\net9.0\argNomeados.genruntimeconfig.cache
+C:\Users\Lucas\Documents\c#_Classe\argNomeados\obj\Debug\net9.0\ref\argNomeados.dll

@@ -1,0 +1,14 @@
+C:\Users\Lucas\Documents\c#_Classe\Return\bin\Debug\net9.0\Return.exe
+C:\Users\Lucas\Documents\c#_Classe\Return\bin\Debug\net9.0\Return.deps.json
+C:\Users\Lucas\Documents\c#_Classe\Return\bin\Debug\net9.0\Return.runtimeconfig.json
+C:\Users\Lucas\Documents\c#_Classe\Return\bin\Debug\net9.0\Return.dll
+C:\Users\Lucas\Documents\c#_Classe\Return\bin\Debug\net9.0\Return.pdb
+C:\Users\Lucas\Documents\c#_Classe\Return\obj\Debug\net9.0\Return.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lucas\Documents\c#_Classe\Return\obj\Debug\net9.0\Return.AssemblyInfoInputs.cache
+C:\Users\Lucas\Documents\c#_Classe\Return\obj\Debug\net9.0\Return.AssemblyInfo.cs
+C:\Users\Lucas\Documents\c#_Classe\Return\obj\Debug\net9.0\Return.csproj.CoreCompileInputs.cache
+C:\Users\Lucas\Documents\c#_Classe\Return\obj\Debug\net9.0\Return.dll
+C:\Users\Lucas\Documents\c#_Classe\Return\obj\Debug\net9.0\refint\Return.dll
+C:\Users\Lucas\Documents\c#_Classe\Return\obj\Debug\net9.0\Return.pdb
+C:\Users\Lucas\Documents\c#_Classe\Return\obj\Debug\net9.0\Return.genruntimeconfig.cache
+C:\Users\Lucas\Documents\c#_Classe\Return\obj\Debug\net9.0\ref\Return.dll

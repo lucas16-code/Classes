@@ -1,0 +1,14 @@
+C:\Users\Lucas\Documents\c#_Classe\arg1\bin\Debug\net9.0\arg1.exe
+C:\Users\Lucas\Documents\c#_Classe\arg1\bin\Debug\net9.0\arg1.deps.json
+C:\Users\Lucas\Documents\c#_Classe\arg1\bin\Debug\net9.0\arg1.runtimeconfig.json
+C:\Users\Lucas\Documents\c#_Classe\arg1\bin\Debug\net9.0\arg1.dll
+C:\Users\Lucas\Documents\c#_Classe\arg1\bin\Debug\net9.0\arg1.pdb
+C:\Users\Lucas\Documents\c#_Classe\arg1\obj\Debug\net9.0\arg1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lucas\Documents\c#_Classe\arg1\obj\Debug\net9.0\arg1.AssemblyInfoInputs.cache
+C:\Users\Lucas\Documents\c#_Classe\arg1\obj\Debug\net9.0\arg1.AssemblyInfo.cs
+C:\Users\Lucas\Documents\c#_Classe\arg1\obj\Debug\net9.0\arg1.csproj.CoreCompileInputs.cache
+C:\Users\Lucas\Documents\c#_Classe\arg1\obj\Debug\net9.0\arg1.dll
+C:\Users\Lucas\Documents\c#_Classe\arg1\obj\Debug\net9.0\refint\arg1.dll
+C:\Users\Lucas\Documents\c#_Classe\arg1\obj\Debug\net9.0\arg1.pdb
+C:\Users\Lucas\Documents\c#_Classe\arg1\obj\Debug\net9.0\arg1.genruntimeconfig.cache
+C:\Users\Lucas\Documents\c#_Classe\arg1\obj\Debug\net9.0\ref\arg1.dll

@@ -1,0 +1,14 @@
+C:\Users\Lucas\Documents\c#_Classe\2Metodo\bin\Debug\net9.0\2Metodo.exe
+C:\Users\Lucas\Documents\c#_Classe\2Metodo\bin\Debug\net9.0\2Metodo.deps.json
+C:\Users\Lucas\Documents\c#_Classe\2Metodo\bin\Debug\net9.0\2Metodo.runtimeconfig.json
+C:\Users\Lucas\Documents\c#_Classe\2Metodo\bin\Debug\net9.0\2Metodo.dll
+C:\Users\Lucas\Documents\c#_Classe\2Metodo\bin\Debug\net9.0\2Metodo.pdb
+C:\Users\Lucas\Documents\c#_Classe\2Metodo\obj\Debug\net9.0\2Metodo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lucas\Documents\c#_Classe\2Metodo\obj\Debug\net9.0\2Metodo.AssemblyInfoInputs.cache
+C:\Users\Lucas\Documents\c#_Classe\2Metodo\obj\Debug\net9.0\2Metodo.AssemblyInfo.cs
+C:\Users\Lucas\Documents\c#_Classe\2Metodo\obj\Debug\net9.0\2Metodo.csproj.CoreCompileInputs.cache
+C:\Users\Lucas\Documents\c#_Classe\2Metodo\obj\Debug\net9.0\2Metodo.dll
+C:\Users\Lucas\Documents\c#_Classe\2Metodo\obj\Debug\net9.0\refint\2Metodo.dll
+C:\Users\Lucas\Documents\c#_Classe\2Metodo\obj\Debug\net9.0\2Metodo.pdb
+C:\Users\Lucas\Documents\c#_Classe\2Metodo\obj\Debug\net9.0\2Metodo.genruntimeconfig.cache
+C:\Users\Lucas\Documents\c#_Classe\2Metodo\obj\Debug\net9.0\ref\2Metodo.dll
